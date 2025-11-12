@@ -27,7 +27,7 @@ function App() {
       {/* <ScrollToTop /> */}
 
       <Navbar />
-      <div className="w-full h-full   mt-20">
+      <div className="w-full h-full">
         <Routes>
           <Route path="/" element={<Homes />} />
         
