@@ -9,6 +9,7 @@ import {
   useLocation,
 } from "react-router-dom";
 import Navbar from "./Shared/Navber/Navbar";
+import Login from "./Pages/Login/Login";
 // import Navbar from "./Shared/Navbar/Navbar";
 
 function ScrollToTop() {
@@ -30,7 +31,7 @@ function App() {
       <div className="w-full h-full">
         <Routes>
           <Route path="/" element={<Homes />} />
-        
+          <Route path="/login" element={<Login />} />
         </Routes>
       </div>
 
