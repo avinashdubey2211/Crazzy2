@@ -12,6 +12,11 @@ import Laptop from "../../Pages/LaptopAccessories/Laptop";
 import Banner2 from "../../Pages/ Banner2/ Banner2";
 import Computer from "../../Pages/ComputerPeripherals/Computer";
 import Banner3 from "../../Pages/Banner3/Banner3";
+import Technology from "../../Pages/SmartTechnology/Technology";
+import Banner4 from "../../Pages/ Banner4/ Banner";
+import Mobile from "../../Pages/MobileAccessories/Mobile";
+import Banner5 from "../../Pages/Banner5/Banner5";
+import Fooder from "../../Shared/Fooder/Fooder";
 
 const Index = () => {
   return (
@@ -27,7 +32,12 @@ const Index = () => {
       <Laptop />
       <Banner2 />
       <Computer />
-      <Banner3/>
+      <Banner3 />
+      <Technology />
+      <Banner4 />
+      <Mobile />
+      <Banner5 />
+      <Fooder/>
     </>
   );
 };
